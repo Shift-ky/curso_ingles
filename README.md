@@ -4,7 +4,7 @@ Aplicativo de estudo de inglês com visual de RPG medieval, cards, frases de pr�
 
 ## Abrir o aplicativo
 
-Acesse: https://htmlpreview.github.io/?https://github.com/Shift-ky/curso_ingles/blob/main/index.html
+Acesse: https://sxmljznlndeptiokdnvb.supabase.co/functions/v1/grimorio
 
 ## Sincronização
 
