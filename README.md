@@ -4,7 +4,7 @@ Aplicativo de estudo de inglês com visual de RPG medieval, cards, frases de pr�
 
 ## Abrir o aplicativo
 
-Acesse: https://cdn.jsdelivr.net/gh/Shift-ky/curso_ingles@main/index.html
+Acesse: https://htmlpreview.github.io/?https://github.com/Shift-ky/curso_ingles/blob/main/index.html
 
 ## Sincronização
 
