@@ -2,11 +2,9 @@
 
 Aplicativo de estudo de inglês com visual de RPG medieval, cards, frases de prática, desafios e sincronização de progresso.
 
-## Abrir em outro aparelho
+## Acessar o site
 
-1. Baixe o [app em ZIP](https://github.com/Shift-ky/curso_ingles/archive/refs/heads/main.zip).
-2. Extraia os arquivos e abra `index.html` no navegador.
-3. Entre com a mesma conta do app para carregar seu progresso.
+Abra [Grimório do Inglês](https://shift-ky.github.io/curso_ingles/) em qualquer aparelho e entre com a mesma conta para carregar seu progresso.
 
 ## Sincronização
 
@@ -17,4 +15,3 @@ Sem entrar na conta, o progresso fica somente no navegador atual.
 ## Dados
 
 A tabela `public.user_progress` armazena o progresso em uma linha por conta, com políticas que limitam cada conta aos próprios dados. O SQL de estrutura está em `supabase/schema.sql`.
-
